@@ -1,4 +1,4 @@
-# Convolutional Models for Image Classification
+# Deep Convolutional Models
 
 ### [VGG-Net](https://arxiv.org/pdf/1409.1556)
   - VGG-Net is a deep convolutional network used for image classification.
