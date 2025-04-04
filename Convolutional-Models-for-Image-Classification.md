@@ -19,7 +19,7 @@
 
 ### [ResNet: Residual Network](https://arxiv.org/pdf/1512.03385)
 - **Key contribution:** introduces skip connections to optimize training of deeper conv nets and reduce the possibility of vanishing gradients.
-- Skip connection
+- ### Skip connection
   - the combination of activation functions for a sequence of stacked layers approximate an identity mapping: H(x) = F(x, W) + x.
   - F(x) + x involves a short-cut connection and channel by channel element-wise addition on 2 feature maps.  
   - this is easier to optimize than an unreferenced mapping H(x)
@@ -29,7 +29,7 @@
   - Typically F(x) is the result of 2 or 3 stacked layers (fully-connected or conv). For  a single layer, F(x) = W1(x) + x, rarely yields benefits.  
      
 - Multiple architectural variants based on the number of conv layers: 50-layer 18-layer, 101-layer, 156-layer
-- Design
+- ### Design
   - Batch-norm after each conv and before activation: Act(BN(conv(x)))
   - for the same output feature map size, layers have the same number of filters
   - if feature map size is halved, the number of filters is doubled top preserve the time complexity of the layer
