@@ -2,6 +2,8 @@
 
 ## Classification Models
 
-- Image classification
+- ### Image classification
+  - Convolutional Models
+  - Transformer Models
 
-- Video Classification
+- ### Video Classification
