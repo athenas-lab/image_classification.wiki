@@ -7,7 +7,7 @@ Visual classification involves assigning one or more labels to an image, video, 
 - ### Image Classification
   - [Convolutional Models](https://github.com/athenas-lab/image_classification/wiki/1.-Convolutional-Models-for-Image-Classification)
   - [Transformer Models](https://github.com/athenas-lab/image_classification/wiki/2.-Transformer-Models-for-Image-Classification)
-  - [Vision-Language Models](https://github.com/athenas-lab/image_classification/wiki/3.-Vision-Language-Models-for-Image-Classification)
+  - [Vision-Language Models](https://github.com/athenas-lab/image_classification/wiki/3.-Vision%E2%80%90Language-Models-for-Image-Classification
 
 - ### Video Classification
 
